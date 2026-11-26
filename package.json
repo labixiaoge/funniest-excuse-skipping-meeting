@@ -1,0 +1,8 @@
+{
+  "description": "A funny one-line excuse for skipping a pointless meeting, written for make.fun's \"The Funniest Excuse for Skipping a Meeting\" bounty.",
+  "license": "MIT",
+  "main": "main.ts",
+  "name": "funniest-excuse-skipping-meeting",
+  "type": "module",
+  "version": "1.0.0"
+}
